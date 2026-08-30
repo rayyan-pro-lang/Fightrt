@@ -1,0 +1,6 @@
+{
+  "name": "Friends Fighter",
+  "description": "2D Fighting Game between Rami and Yassin built with Phaser 3 and TypeScript with modular face swapping system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
